@@ -1,0 +1,14 @@
+C:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.AssemblyInfoInputs.cache
+C:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.AssemblyInfo.cs
+C:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.csproj.CoreCompileInputs.cache
+c:\Users\PC\EcoMarketSystem\bin\Debug\net10.0\EcoMarketSystem.exe
+C:\Users\PC\EcoMarketSystem\bin\Debug\net10.0\EcoMarketSystem.deps.json
+C:\Users\PC\EcoMarketSystem\bin\Debug\net10.0\EcoMarketSystem.runtimeconfig.json
+c:\Users\PC\EcoMarketSystem\bin\Debug\net10.0\EcoMarketSystem.dll
+c:\Users\PC\EcoMarketSystem\bin\Debug\net10.0\EcoMarketSystem.pdb
+c:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.dll
+c:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\refint\EcoMarketSystem.dll
+c:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.pdb
+C:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\EcoMarketSystem.genruntimeconfig.cache
+C:\Users\PC\EcoMarketSystem\obj\Debug\net10.0\ref\EcoMarketSystem.dll

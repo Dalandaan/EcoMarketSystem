@@ -1,0 +1,2 @@
+1,tomatoe,50,1,vegetable
+1,choco,12,2,flavor
